@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace steward",
+    "description": "Clicking New Session first opens a chooser for a workspace and mode: search existing workspaces, create a folder, or add an existing folder, then pick an available mode (Standard is preferred by default and the last choice is remembered) and start the session. A Workspace steward sidebar panel also brings workspace management together: find same-name workspaces and workspaces with no sessions, create, open, rename, reorder, and remove workspace registrations. Removing a registration keeps the folder and its session history. This version does not watch folders or adopt directories in the background."
+  }
+}

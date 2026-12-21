@@ -1,0 +1,58 @@
+{
+  "name": "dsh-workspace-steward",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Workspace steward for DeepSeek Harness: pick or create a workspace and mode before a new session, and manage workspaces in one place.",
+  "license": "MIT",
+  "author": "dsh-workspace-steward contributors",
+  "homepage": "https://github.com/wushilunhui-creator/dsh-workspace-steward#readme",
+  "bugs": {
+    "url": "https://github.com/wushilunhui-creator/dsh-workspace-steward/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wushilunhui-creator/dsh-workspace-steward.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "workspace",
+    "workspace-manager",
+    "new-session"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}
